@@ -1,0 +1,45 @@
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
+
+# Dart / Flutter
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+build/
+.idea/
+.vscode/
+
+# Android
+**/local.properties
+**/android/app/*.keystore
+**/android/key.properties
+**/android/*.iml
+
+# iOS
+**/ios/Pods/
+**/ios/Runner.xcworkspace/
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Flutter/Flutter.framework
+
+# Firebase / Google files (do NOT commit if they contain credentials)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Env files
+.env
+*.env
+
